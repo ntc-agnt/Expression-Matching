@@ -1,0 +1,12 @@
+name: exprmatch_env
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - r-base=4.3.3
+  - r-matchit
+  # TODO (Expression-Matching specialist): add the deps matchit_match.R needs, e.g.:
+  # - r-optparse
+  # - r-dplyr
+  # - bioconductor-deseq2   # if you read DESeq2 objects directly

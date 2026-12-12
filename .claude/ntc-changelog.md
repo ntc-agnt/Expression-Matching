@@ -36,3 +36,6 @@ Entry format (newest first):
 
 ## 2026-11-03 · claude/matchit-matcher
 - Prototype: MatchIt-based covariate matcher (joint expression+length nearest-neighbour) as an alternative to decile expression matching, with QC (balance table + distribution plots); adds matchitMatched.R, matchQC.R, main_matchit.R; experimental branch, not merged; affects results: no
+
+## 2026-12-12 · (EO) · NTC-038 env single-home
+Brief filed: adopt `.claude/env-seed/exprmatch_env.yaml` as root `exprmatch_env.yaml`. Overlay-only; code/branches/PRs untouched. — EO
